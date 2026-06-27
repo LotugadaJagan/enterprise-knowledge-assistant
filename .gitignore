@@ -1,15 +1,10 @@
 __pycache__/
 *.pyc
-.env
-venv/
-.venv/
 chroma_db/
-.DS_Store
-.streamlit/secrets.toml
-
-# Ignore model and logs
-*.llamafile
-*.log
-
-# Uploaded files
 uploads/
+logs/
+*.llamafile
+*.gguf
+.env
+.DS_Store
+setup.py
